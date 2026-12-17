@@ -1,0 +1,16 @@
+{
+  "name": "AI Projects Showcase",
+  "short_name": "AI Showcase",
+  "description": "Find Ready-Made AI Projects. Watch Working Demo. Book Directly.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

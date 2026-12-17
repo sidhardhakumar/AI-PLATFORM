@@ -1,0 +1,374 @@
+[
+  {
+    "id": "whatsapp-bot-coaching-centre",
+    "title": "WhatsApp Bot for Coaching Centre",
+    "domain": "Education",
+    "price": 8000,
+    "builderName": "Aarav Sharma",
+    "publisherId": "google_publisher",
+    "builderSkills": ["Node.js", "WhatsApp Cloud API", "OpenAI", "MongoDB"],
+    "rating": 4.9,
+    "totalProjectsByBuilder": 7,
+    "deliveryDays": 4,
+    "views": 342,
+    "videoDuration": "1:35",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Automated admissions, fee reminders, and test results delivered directly on WhatsApp.",
+    "longDescription": "Built specifically for Indian coaching institutes and tuition centres, this AI-powered WhatsApp assistant handles student inquiries 24/7, shares batch timings and fee structures, sends automated monthly fee reminders to parents, and broadcasts JEE/NEET/board test scorecards in PDF format.",
+    "features": [
+      "24/7 automated admission inquiry & syllabus sharing",
+      "Scheduled monthly fee due reminders with payment link",
+      "Instant test result & attendance broadcast to parents",
+      "Google Sheets & Excel student database sync",
+      "Multi-language support (English, Hindi, Hinglish)"
+    ],
+    "whatsappNumber": "919876543210"
+  },
+  {
+    "id": "clinic-appointment-ai-bot",
+    "title": "Clinic Appointment AI Bot",
+    "domain": "Shop & Local Business",
+    "price": 12000,
+    "builderName": "Priya Nair",
+    "publisherId": "pub_priya",
+    "builderSkills": ["Python", "FastAPI", "Twilio", "PostgreSQL"],
+    "rating": 4.8,
+    "totalProjectsByBuilder": 5,
+    "deliveryDays": 5,
+    "views": 289,
+    "videoDuration": "1:45",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Patients book, reschedule, and get doctor slot reminders seamlessly on WhatsApp.",
+    "longDescription": "Eliminate front-desk phone chaos at clinics and diagnostic centres. Patients message your clinic's WhatsApp number, pick their preferred doctor and time slot, receive an instant token number, and get automated reminders 2 hours before their visit.",
+    "features": [
+      "Real-time doctor slot availability & instant token generation",
+      "Automated 2-hour prior appointment reminders",
+      "One-tap reschedule or cancellation flow",
+      "Digital prescription & lab report sharing",
+      "Receptionist dashboard to manage walk-in patients"
+    ],
+    "whatsappNumber": "919811223344"
+  },
+  {
+    "id": "ai-resume-builder-students",
+    "title": "AI Resume Builder for Students",
+    "domain": "Web AI Tools",
+    "price": 5000,
+    "builderName": "Rohan Verma",
+    "publisherId": "pub_rohan",
+    "builderSkills": ["React", "Next.js", "Gemini API", "Tailwind CSS"],
+    "rating": 4.7,
+    "totalProjectsByBuilder": 9,
+    "deliveryDays": 3,
+    "views": 410,
+    "videoDuration": "1:20",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "image": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "ATS-friendly resume generator tailored for freshers, campus placements, and internships.",
+    "longDescription": "A clean web tool designed for colleges, placement cells, and ed-tech startups. Students enter their projects, internships, and skills, and the AI rewrites bullet points with strong action verbs, scores ATS compatibility, and exports a crisp 1-page PDF.",
+    "features": [
+      "ATS score checker against target job descriptions",
+      "AI-powered project & internship bullet point enhancer",
+      "3 clean, recruiter-approved PDF templates",
+      "Instant cover letter generator for LinkedIn & Internshala",
+      "Custom college/brand white-labeling ready"
+    ],
+    "whatsappNumber": "919765432109"
+  },
+  {
+    "id": "instagram-reels-automation-shops",
+    "title": "Instagram Reels Automation for Shops",
+    "domain": "Content & Reels",
+    "price": 6000,
+    "builderName": "Ananya Gupta",
+    "publisherId": "pub_ananya",
+    "builderSkills": ["Python", "FFmpeg", "OpenAI", "Instagram Graph API"],
+    "rating": 4.6,
+    "totalProjectsByBuilder": 4,
+    "deliveryDays": 3,
+    "views": 215,
+    "videoDuration": "1:50",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4",
+    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Auto-generate product showcase Reels with trending captions, voiceover, and DM replies.",
+    "longDescription": "Built for boutique owners, jewellery shops, and local D2C brands. Upload 3-5 product photos, and the system generates a beat-synced vertical Reel with AI Hindi/English voiceover, catchy captions, and auto-replies to 'Price?' comments via Instagram DM.",
+    "features": [
+      "Auto-creates 9:16 vertical Reels from product photos",
+      "AI script & voiceover in Hindi and English",
+      "Auto-DM product price & WhatsApp link on 'Price?' comments",
+      "Trending hashtag & caption generator",
+      "Scheduled posting calendar for 30 days"
+    ],
+    "whatsappNumber": "919900112233"
+  },
+  {
+    "id": "kirana-shop-order-bot",
+    "title": "Kirana Shop Order Bot",
+    "domain": "Shop & Local Business",
+    "price": 7000,
+    "builderName": "Vikram Patel",
+    "publisherId": "pub_vikram",
+    "builderSkills": ["Node.js", "WhatsApp API", "Firebase", "React"],
+    "rating": 4.8,
+    "totalProjectsByBuilder": 6,
+    "deliveryDays": 4,
+    "views": 198,
+    "videoDuration": "1:30",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Let neighbourhood customers order groceries via text, voice note, or photo of a list.",
+    "longDescription": "Designed for Indian kirana stores and supermarkets. Customers can send a typed list, a handwritten parchi photo, or a Hindi voice note on WhatsApp. The AI extracts items, calculates the bill, and sends it to the shopkeeper for quick packing and UPI collection.",
+    "features": [
+      "Reads handwritten grocery lists & voice notes",
+      "Instant itemized bill generation with UPI QR code",
+      "Repeat-last-order in a single tap for regular customers",
+      "Simple owner dashboard to mark items out-of-stock",
+      "Delivery boy status updates on WhatsApp"
+    ],
+    "whatsappNumber": "919822334455"
+  },
+  {
+    "id": "real-estate-lead-capture-bot",
+    "title": "Real Estate Lead Capture Bot",
+    "domain": "Business Automation",
+    "price": 15000,
+    "builderName": "Siddharth Joshi",
+    "publisherId": "pub_siddharth",
+    "builderSkills": ["Python", "LangChain", "WhatsApp Cloud API", "HubSpot"],
+    "rating": 5.0,
+    "totalProjectsByBuilder": 11,
+    "deliveryDays": 6,
+    "views": 520,
+    "videoDuration": "1:55",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Qualifies property buyers, shares brochures, and books site visits automatically.",
+    "longDescription": "Built for builders, channel partners, and property consultants. Every Facebook/Instagram ad lead receives an instant WhatsApp message within 5 seconds. The AI qualifies budget, BHK preference, and location, sends floor plans, and books a weekend site visit.",
+    "features": [
+      "5-second instant response to Meta & Google Ad leads",
+      "Smart qualification (Budget, BHK, Possession timeline)",
+      "Automated PDF brochure & Google Maps pin sharing",
+      "Calendar sync for site visit scheduling",
+      "CRM & Google Sheets lead pipeline tracking"
+    ],
+    "whatsappNumber": "919833445566"
+  },
+  {
+    "id": "ai-test-paper-generator",
+    "title": "AI Test Paper Generator",
+    "domain": "Education",
+    "price": 9000,
+    "builderName": "Neha Kulkarni",
+    "publisherId": "pub_neha",
+    "builderSkills": ["React", "Python", "OpenAI", "LaTeX"],
+    "rating": 4.7,
+    "totalProjectsByBuilder": 5,
+    "deliveryDays": 4,
+    "views": 176,
+    "videoDuration": "1:40",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Create CBSE, ICSE, JEE, and NEET question papers with answer keys in 60 seconds.",
+    "longDescription": "Save teachers hours of manual typing. Select the class, subject, chapters, and difficulty mix (Easy/Medium/Hard), and the AI generates a formatted, print-ready question paper with your institute's watermark and a separate solution key.",
+    "features": [
+      "Supports MCQs, assertion-reason, and subjective questions",
+      "Custom coaching/school logo & watermark on every page",
+      "Difficulty level distribution control",
+      "One-click export to Word (.docx) and PDF",
+      "Automatic answer key & step-by-step solutions"
+    ],
+    "whatsappNumber": "919844556677"
+  },
+  {
+    "id": "salon-booking-reminder-system",
+    "title": "Salon Booking + Reminder System",
+    "domain": "Shop & Local Business",
+    "price": 6500,
+    "builderName": "Kabir Malhotra",
+    "publisherId": "pub_kabir",
+    "builderSkills": ["React", "Node.js", "WhatsApp API", "SQLite"],
+    "rating": 4.5,
+    "totalProjectsByBuilder": 4,
+    "deliveryDays": 3,
+    "views": 144,
+    "videoDuration": "",
+    "videoUrl": "",
+    "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Automated stylist booking, no-show reduction reminders, and birthday discount messages.",
+    "longDescription": "A complete booking & retention tool for unisex salons, spas, and grooming studios. Clients book their favourite stylist and service on WhatsApp, get automated reminders, and receive festive/birthday combo offers to boost repeat visits.",
+    "features": [
+      "Service & stylist-wise slot booking on WhatsApp",
+      "Automated reminder 3 hours before appointment",
+      "Birthday & anniversary discount campaign sender",
+      "Customer visit history & preference notes",
+      "Daily revenue & booking summary for owner"
+    ],
+    "whatsappNumber": "919855667788"
+  },
+  {
+    "id": "ai-product-photo-editor-sellers",
+    "title": "AI Product Photo Editor for Sellers",
+    "domain": "Content & Reels",
+    "price": 4500,
+    "builderName": "Ishita Sen",
+    "publisherId": "pub_ishita",
+    "builderSkills": ["Python", "Stable Diffusion", "React", "FastAPI"],
+    "rating": 4.4,
+    "totalProjectsByBuilder": 3,
+    "deliveryDays": 2,
+    "views": 265,
+    "videoDuration": "1:10",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Turn phone-clicked product photos into Amazon, Flipkart, and Meesho studio shots.",
+    "longDescription": "Stop spending thousands on studio shoots. Upload a raw smartphone photo of your product, and the AI removes the messy background, adds realistic shadows, and places it on clean white or lifestyle backgrounds compliant with Indian marketplace guidelines.",
+    "features": [
+      "One-click background removal & studio lighting",
+      "Amazon/Flipkart white-background compliance mode",
+      "10+ lifestyle scene presets (marble, wood, festive)",
+      "Batch processing up to 20 images at once",
+      "High-resolution PNG/JPG export"
+    ],
+    "whatsappNumber": "919866778899"
+  },
+  {
+    "id": "smart-attendance-face-recognition",
+    "title": "Smart Attendance with Face Recognition",
+    "domain": "Robotics & IoT",
+    "price": 18000,
+    "builderName": "Arjun Deshmukh",
+    "publisherId": "pub_arjun",
+    "builderSkills": ["Python", "OpenCV", "Raspberry Pi", "React"],
+    "rating": 4.9,
+    "totalProjectsByBuilder": 8,
+    "deliveryDays": 7,
+    "views": 388,
+    "videoDuration": "1:58",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Contactless AI camera attendance for schools, offices, and factories with WhatsApp alerts.",
+    "longDescription": "Proxy-proof attendance system running on a standard webcam or Raspberry Pi. Recognizes faces in under 0.5 seconds, logs entry/exit timestamps, and sends instant WhatsApp notifications to parents or HR managers.",
+    "features": [
+      "Sub-second face recognition with anti-spoofing",
+      "Instant WhatsApp alert to parents/HR on check-in",
+      "Works offline with automatic cloud sync",
+      "Monthly attendance & late-mark Excel export",
+      "Supports up to 1,000+ registered faces"
+    ],
+    "whatsappNumber": "919877889900"
+  },
+  {
+    "id": "restaurant-table-booking-bot",
+    "title": "Restaurant Table Booking Bot",
+    "domain": "Business Automation",
+    "price": 10000,
+    "builderName": "Meera Iyer",
+    "publisherId": "pub_meera",
+    "builderSkills": ["Node.js", "WhatsApp Cloud API", "MongoDB", "React"],
+    "rating": 4.6,
+    "totalProjectsByBuilder": 6,
+    "deliveryDays": 4,
+    "views": 230,
+    "videoDuration": "1:25",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Zero-commission table reservations, digital menu, and feedback collection on WhatsApp.",
+    "longDescription": "Built for cafes, family restaurants, and lounges. Guests scan a QR code or message on WhatsApp to reserve a table, browse the digital menu, and receive an automated feedback request after dining—helping you grow Google Reviews.",
+    "features": [
+      "Instant table reservation with party size & time",
+      "Interactive digital menu with chef specials",
+      "Automated post-visit Google Review booster",
+      "Waitlist management during weekend rush",
+      "Floor manager tablet view for table status"
+    ],
+    "whatsappNumber": "919888990011"
+  },
+  {
+    "id": "iot-plant-watering-ai-alert",
+    "title": "IoT Plant Watering + AI Alert",
+    "domain": "Robotics & IoT",
+    "price": 11000,
+    "builderName": "Devansh Rao",
+    "publisherId": "pub_devansh",
+    "builderSkills": ["ESP32", "Python", "MQTT", "React"],
+    "rating": 4.5,
+    "totalProjectsByBuilder": 4,
+    "deliveryDays": 6,
+    "views": 162,
+    "videoDuration": "",
+    "videoUrl": "",
+    "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=80",
+    "screenshots": [
+      "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=900&q=80"
+    ],
+    "shortDescription": "Automated soil-moisture irrigation with AI weather-aware alerts for nurseries & farms.",
+    "longDescription": "Smart agriculture & nursery automation kit powered by ESP32 sensors. Monitors soil moisture, temperature, and humidity in real time, triggers water pumps automatically, and sends AI-driven crop care alerts to the owner's phone.",
+    "features": [
+      "Real-time soil moisture & temperature monitoring",
+      "Automatic water pump control with dry-run protection",
+      "AI weather-aware watering schedule adjustments",
+      "WhatsApp/SMS alerts for low water tank or anomalies",
+      "Mobile-friendly live sensor dashboard"
+    ],
+    "whatsappNumber": "919899001122"
+  }
+]
